@@ -1,3 +1,3 @@
-# hh
+# homie
 Homieshosting
 https://homieshosting.xyz
